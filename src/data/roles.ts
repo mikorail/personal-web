@@ -80,5 +80,6 @@ export const profileInfo = {
   social: {
     github: "https://github.com/mikorail",
     linkedin: "https://linkedin.com/in/pratitasujatmika",
+    medium: "https://medium.com/@mekarmerak",
   },
 };
